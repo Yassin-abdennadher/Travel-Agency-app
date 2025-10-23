@@ -7,7 +7,7 @@ var btnrech = document.getElementById('rech');
 btnsearch.addEventListener('click', () => {
     // Récupérer la valeur AU MOMENT du clic
     let searchterm = inpsearch.value.toLowerCase().trim();
-    
+
     fetch('./destination.json')
         .then(res => res.json())
         .then(data => {
@@ -49,12 +49,22 @@ btnrech.addEventListener('click', () => {
             console.log(voyfiltre);
 
             voytrouve = voyfiltre.map(vt => vt.destination);
-            
-            if (voytrouve.length > 0) {
-                alert(`les voyage trouvè pour : ${voytrouve}
-                    et la date de depart est : ${searchd}`);
+
+            if (voyfiltre.length > 0) {
+                let message = "✈️ VOLS DISPONIBLES :\n\n";
+
+                voyfiltre.forEach(destination => {
+                    destination.vols.forEach(vol => {
+                        if (vol.date_depart === searchd) {
+                            message += `• ${destination.destination} - ${vol.compagnie}\n`;
+                            message += `  ${vol.heure_depart} → ${vol.heure_arrivee} | ${vol.prix}€\n\n`;
+                        }
+                    });
+                });
+
+                alert(message);
             } else {
-                alert('aucun voyage trouvé');
+                alert(`Aucun vol ${searchterm1} le ${searchd}`);
             }
         })
         .catch(error => {
