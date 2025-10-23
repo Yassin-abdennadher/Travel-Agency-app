@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="travelAgency.css">
+        <title>Travel Agency</title>
+    </head>
+    <body>
+        <head>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+                <div class="container-fluid">
+                    <a class="navbar-brand" style="text-align: center;" href="#">Travel <br> Agency</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Accueil</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Destination
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Afrique</a></li>
+                                    <li><a class="dropdown-item" href="#">Europe</a></li>
+                                    <li><a class="dropdown-item" href="#">Asie</a></li>
+                                    <li><a class="dropdown-item" href="#">Amerique</a></li>
+                                    <li><a class="dropdown-item" href="#">Moyen Orient</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Circuits">Circuits</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#contact">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Se Connecter</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input id="inpsea" class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                            <button class="btn btn-outline-success" id="sear" type="button">Search</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </head>
+        <section class="hero" style="margin-top: 5%;">
+        <div class="container">
+            <h1>Votre voyage de rêve commence ici</h1>
+            <p>Découvrez des destinations exceptionnelles avec nos experts</p>
+            <div class="row">
+                <div class="col-md-6 mb-2">
+                    <input type="text" id="voy1" list="options" class="form-control" placeholder="Où souhaitez-vous aller ?">
+                    <datalist id="options">
+                        <option>Paris,France</option>
+                        <option>Marseille,France</option>
+                        <option>Nice,France</option>
+                        <option>Lile,France</option>
+                        <option>Tunis,Tunisie</option>
+                        <option>Monastir,Tunisie</option>
+                        <option>Djerba,Tunisie</option>
+                        <option>Enfidha,Tunisie</option>
+                        <option>Tokyo,Japon</option>
+                        <option>Osaka,Japon</option>
+                        <option>Fukuoka,Japon</option>
+                    </datalist>
+                </div>
+                <div class="col-md-3 mb-2">
+                    <input type="date" id="dated" class="form-control"  aria-describedby="DB">
+                    <span id="DB" class="form-text">Date de départ</span>
+                </div>
+                <div class="col-md-3">
+                    <button class="btn btn-outline-success btn-rechercher" id="rech" type="button">Rechercher</button>
+                </div>
+            </div>
+        </div>
+        </section>
+        <section id="choixVoyage" style="background-image: url('High\ Resolution\ Aircraft\ Wallpaper\ HD.jpg');margin-top: 5%;">
+            <div class="container">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-6">
+                            <h1 class="display-3 fw-bold mb-4">Partez vers l'Inconnu</h1>
+                            <p class="lead mb-5">Découvrez des expériences uniques et des destinations exceptionnelles avec nos experts. Votre prochaine aventure commence ici.</p>
+                            <button class="btn btn-success btn-lg px-5 py-3">Explorer les Destinations <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                        <div class="col-lg-5 offset-lg-1 mt-5 mt-lg-0">
+                            <div class="search-card p-4 shadow">
+                                <h3 class="text-dark mb-4">Trouvez Votre Voyage Parfait</h3>
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="destination" class="form-label text-dark">Destination de rêve</label>
+                                        <input type="text" class="form-control" id="destination" list="options" placeholder="Où souhaitez-vous aller ?">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="date" class="form-label text-dark">Dates du voyage</label>
+                                        <input type="date" class="form-control" id="date">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="travelers" class="form-label text-dark">Nombre de voyageurs</label>
+                                        <select class="form-select" id="travelers">
+                                            <option selected>1 voyageur</option>
+                                            <option>2 voyageurs</option>
+                                            <option>3 voyageurs</option>
+                                            <option>4 voyageurs ou plus</option>
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="btn btn-warning w-100 py-2 fw-bold">Rechercher</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="destinations" style="margin-top: 5%;">
+                <div class="container">
+                <h1 class="text-center mb-5 text-dark">Nos Destinations Populaires</h1>
+                <div class="row g-4">
+                    <!-- Destination 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="destination-card bg-white">
+                            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bali, Indonésie" class="destination-image">
+                            <div class="p-4">
+                                <h2 class="destination-title">Bali, Indonésie</h2>
+                                <p class="destination-description">Découvrez l'île des dieux avec ses rizières en terrasses, ses temples sacrés et ses plages de sable fin. Une destination parfaite pour les amateurs de culture, de nature et de détente.</p>
+                                <div class="destination-price">À partir de 899€</div>
+                                <a href="#" class="btn btn-outline-success">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="destination-card bg-white">
+                            <img src="https://images.unsplash.com/photo-1536152470836-b943b246224c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Santorini, Grèce" class="destination-image">
+                            <div class="p-4">
+                                <h2 class="destination-title">Santorini, Grèce</h2>
+                                <p class="destination-description">Vivez la magie des couchers de soleil sur les maisons blanches et bleues de cette île paradisiaque. Dégustez la cuisine méditerranéenne et explorez les villages pittoresques.</p>
+                                <div class="destination-price">À partir de 649€</div>
+                                <a href="#" class="btn btn-outline-success">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="destination-card bg-white">
+                            <img src="https://images.unsplash.com/photo-1513326738677-b964603b136d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kyoto, Japon" class="destination-image">
+                            <div class="p-4">
+                                <h2 class="destination-title">Kyoto, Japon</h2>
+                                <p class="destination-description">Plongez dans la culture traditionnelle japonaise avec ses temples anciens, ses jardins zen et ses quartiers historiques. Une expérience unique entre tradition et modernité.</p>
+                                <div class="destination-price">À partir de 1299€</div>
+                                <a href="#" class="btn btn-outline-success">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination 4 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="destination-card bg-white">
+                            <img src="paul-macallan-CFKksjYRSQ8-unsplash.jpg" alt="Marrakech, Maroc" class="destination-image">
+                            <div class="p-4">
+                                <h2 class="destination-title">Marrakech, Maroc</h2>
+                                <p class="destination-description">Immergez-vous dans l'atmosphère envoûtante de la ville rouge avec ses souks animés, ses palais somptueux et ses jardins luxuriants. Une expérience sensorielle unique.</p>
+                                <div class="destination-price">À partir de 499€</div>
+                                <a href="#" class="btn btn-outline-success">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination 5 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="destination-card bg-white">
+                            <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="New York, USA" class="destination-image">
+                            <div class="p-4">
+                                <h2 class="destination-title">New York, USA</h2>
+                                <p class="destination-description">Vivez l'énergie de la ville qui ne dort jamais avec ses gratte-ciel emblématiques, ses musées mondialement connus et sa scène culturelle vibrante. La ville de tous les possibles.</p>
+                                <div class="destination-price">À partir de 799€</div>
+                                <a href="#" class="btn btn-outline-success">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination 6 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="destination-card bg-white">
+                            <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Seychelles" class="destination-image">
+                            <div class="p-4">
+                                <h2 class="destination-title">Seychelles</h2>
+                                <p class="destination-description">Évadez-vous vers ces îles paradisiaques aux eaux turquoise et aux plages de sable blanc. Un sanctuaire pour la plongée sous-marine et la détente absolue.</p>
+                                <div class="destination-price">À partir de 1599€</div>
+                                <a href="#" class="btn btn-outline-success">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="Circuits">
+            <section class="circuits py-5">
+                <div class="container">
+                    <h2 class="text-center mb-5">Nos Circuits Populaires</h2>
+                    <div class="row">
+                        <!-- Circuit 1 -->
+                        <div class="col-md-4 mb-4">
+                            <div class="accordion" id="accordionTunisie">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTunisie" aria-expanded="true" aria-controls="collapseTunisie">
+                                            <i class="fa-solid fa-clock me-2"></i> Découverte de la Tunisie - 7 jours | <i class="fa-solid fa-sack-dollar ms-2 me-1"></i> À partir de 500€
+                                        </button>
+                                    </h2>
+                                    <div id="collapseTunisie" class="accordion-collapse collapse show">
+                                        <div class="accordion-body">
+                                            <div class="row">
+                                                <div class="col-md-12">
+                                                    <img src="noelle-guirola-5NqUXa6pZDM-unsplash.jpg" class="img-fluid rounded" alt="Circuit Tunisie" style="height: 150px; object-fit: cover; width: 100%;">
+                                                </div>
+                                                <div class="col-md-12">
+                                                    <p><strong>Destinations :</strong> Tunis, Sousse, Djerba</p>
+                                                    <p>Découvrez les merveilles de la Tunisie avec ce circuit complet incluant les sites historiques, les plages paradisiaques et la culture locale authentique.</p>
+                                                    <button class="btn btn-outline-success">Réserver ce voyage</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Circuit 2 - Tour d'Europe -->
+                        <div class="col-md-4 mb-4">
+                            <div class="accordion" id="accordionEurope">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEurope" aria-expanded="true" aria-controls="collapseEurope">
+                                            <i class="fa-solid fa-clock me-2"></i> Tour d'Europe - 14 jours | <i class="fa-solid fa-sack-dollar ms-2 me-1"></i> À partir de 1200€
+                                        </button>
+                                    </h2>
+                                    <div id="collapseEurope" class="accordion-collapse collapse show">
+                                        <div class="accordion-body">
+                                            <div class="row">
+                                                <div class="col-md-12">
+                                                    <img src="leonard-cotte-R5scocnOOdM-unsplash.jpg" class="img-fluid rounded" alt="Circuit Europe" style="height: 150px; object-fit: cover; width: 100%;">
+                                                </div>
+                                                <div class="col-md-12">
+                                                    <p><strong>Destinations :</strong> Paris, Rome, Madrid</p>
+                                                    <p>Explorez les capitales européennes avec ce circuit exceptionnel incluant les monuments emblématiques, la gastronomie locale et l'histoire riche du Vieux Continent.</p>
+                                                    <button class="btn btn-outline-success">Réserver ce voyage</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Circuit 3 - Aventure en Asie -->
+                        <div class="col-md-4 mb-4">
+                            <div class="accordion" id="accordionAsie">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAsie" aria-expanded="true" aria-controls="collapseAsie">
+                                            <i class="fa-solid fa-clock me-2"></i> Aventure en Asie - 10 jours | <i class="fa-solid fa-sack-dollar ms-2 me-1"></i> À partir de 800€
+                                        </button>
+                                    </h2>
+                                    <div id="collapseAsie" class="accordion-collapse collapse show">
+                                        <div class="accordion-body">
+                                            <div class="row">
+                                                <div class="col-md-12">
+                                                    <img src="christian-joudrey-9bdt03k4ujw-unsplash (1).jpg" class="img-fluid rounded" alt="Circuit Asie" style="height: 150px; object-fit: cover; width: 100%;">
+                                                </div>
+                                                <div class="col-md-12">
+                                                    <p><strong>Destinations :</strong> Tokyo, Bangkok, Bali</p>
+                                                    <p>Plongez dans l'aventure asiatique avec ce circuit fascinant combinant modernité, traditions ancestrales et paysages à couper le souffle.</p>
+                                                    <button class="btn btn-outline-success">Réserver ce voyage</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+        <section id="contact">
+            <div class="container">
+                <h1>Pour Nous Contacter</h1>
+                <h6>Un petit Probléme ? N'hésiter pas a nous contacter.</h6>
+                <div class="row">
+                    <div class="col-lg-8 mt-4 mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Votre email</label>
+                        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+                    </div>
+                    <div class="col-lg-4 mt-4 mb-3">
+                        <label for="name" class="form-label">Votre nom</label>
+                        <input type="name" class="form-control" id="name" placeholder="Votre nom">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="Textarea1" class="form-label">Votre message</label>
+                    <textarea class="form-control" id="Textarea1" rows="4"></textarea>
+                    <button type="submit" class="btn btn-outline-success mt-4">Envoyer</button>
+                </div>
+            </div>
+        </section>
+        <footer class="bg-dark text-light py-4 mt-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p class="mb-0">&copy; 2025 Travel Agency. Tous droits réservés.</p>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="travelAgency.js"></script>
+    </body>
+</html>

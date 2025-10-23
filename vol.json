@@ -1,0 +1,246 @@
+{
+  "volsg": [
+    {
+      "id": 1,
+      "destination": "Paris,France",
+      "vols": [
+        {
+          "date_depart": "2025-02-15",
+          "compagnie": "Air France",
+          "numero_vol": "AF1234",
+          "duree": "2h15",
+          "heure_depart": "08:30",
+          "heure_arrivee": "10:45",
+          "prix": 150,
+          "classe": "Economique"
+        },
+        {
+          "date_depart": "2025-02-15",
+          "compagnie": "Air Inter",
+          "numero_vol": "IT5678",
+          "duree": "2h00",
+          "heure_depart": "14:20",
+          "heure_arrivee": "16:20",
+          "prix": 120,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "destination": "Marseille,France",
+      "vols": [
+        {
+          "date_depart": "2025-02-16",
+          "compagnie": "Air France",
+          "numero_vol": "AF2345",
+          "duree": "1h30",
+          "heure_depart": "09:15",
+          "heure_arrivee": "10:45",
+          "prix": 89,
+          "classe": "Economique"
+        },
+        {
+          "date_depart": "2025-02-16",
+          "compagnie": "EasyJet",
+          "numero_vol": "U2891",
+          "duree": "1h45",
+          "heure_depart": "16:10",
+          "heure_arrivee": "17:55",
+          "prix": 75,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "destination": "Nice,France",
+      "vols": [
+        {
+          "date_depart": "2025-02-14",
+          "compagnie": "Air France",
+          "numero_vol": "AF3456",
+          "duree": "1h45",
+          "heure_depart": "07:45",
+          "heure_arrivee": "09:30",
+          "prix": 95,
+          "classe": "Economique"
+        },
+        {
+          "date_depart": "2025-02-14",
+          "compagnie": "Ryanair",
+          "numero_vol": "FR4567",
+          "duree": "1h50",
+          "heure_depart": "19:20",
+          "heure_arrivee": "21:10",
+          "prix": 65,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "destination": "Lille,France",
+      "vols": [
+        {
+          "date_depart": "2025-02-18",
+          "compagnie": "Air France",
+          "numero_vol": "AF5678",
+          "duree": "1h15",
+          "heure_depart": "11:30",
+          "heure_arrivee": "12:45",
+          "prix": 110,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "destination": "Tunis,Tunisie",
+      "vols": [
+        {
+          "date_depart": "2025-02-18",
+          "compagnie": "Tunisair",
+          "numero_vol": "TU1234",
+          "duree": "2h30",
+          "heure_depart": "13:45",
+          "heure_arrivee": "16:15",
+          "prix": 250,
+          "classe": "Economique"
+        },
+        {
+          "date_depart": "2025-02-18",
+          "compagnie": "Air France",
+          "numero_vol": "AF7890",
+          "duree": "2h45",
+          "heure_depart": "10:20",
+          "heure_arrivee": "13:05",
+          "prix": 280,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "destination": "Monastir,Tunisie",
+      "vols": [
+        {
+          "date_depart": "2025-02-17",
+          "compagnie": "Nouvelair",
+          "numero_vol": "BJ2345",
+          "duree": "2h45",
+          "heure_depart": "14:30",
+          "heure_arrivee": "17:15",
+          "prix": 280,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "destination": "Djerba,Tunisie",
+      "vols": [
+        {
+          "date_depart": "2025-02-19",
+          "compagnie": "Tunisair",
+          "numero_vol": "TU3456",
+          "duree": "3h00",
+          "heure_depart": "15:45",
+          "heure_arrivee": "18:45",
+          "prix": 320,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "destination": "Enfidha,Tunisie",
+      "vols": [
+        {
+          "date_depart": "2025-02-20",
+          "compagnie": "Nouvelair",
+          "numero_vol": "BJ4567",
+          "duree": "2h50",
+          "heure_depart": "12:15",
+          "heure_arrivee": "15:05",
+          "prix": 270,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "destination": "Tokyo,Japon",
+      "vols": [
+        {
+          "date_depart": "2025-02-20",
+          "compagnie": "Air France",
+          "numero_vol": "AF2765",
+          "duree": "13h30",
+          "heure_depart": "13:00",
+          "heure_arrivee": "08:30",
+          "prix": 850,
+          "classe": "Economique"
+        },
+        {
+          "date_depart": "2025-02-20",
+          "compagnie": "Japan Airlines",
+          "numero_vol": "JL4567",
+          "duree": "13h45",
+          "heure_depart": "15:20",
+          "heure_arrivee": "10:05",
+          "prix": 920,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "destination": "Osaka,Japon",
+      "vols": [
+        {
+          "date_depart": "2025-02-22",
+          "compagnie": "KLM",
+          "numero_vol": "KL5678",
+          "duree": "14h00",
+          "heure_depart": "11:45",
+          "heure_arrivee": "08:45",
+          "prix": 920,
+          "classe": "Economique"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "destination": "Fukuoka,Japon",
+      "vols": [
+        {
+          "date_depart": "2025-02-24",
+          "compagnie": "Qatar Airways",
+          "numero_vol": "QR7890",
+          "duree": "16h30",
+          "heure_depart": "09:30",
+          "heure_arrivee": "12:00",
+          "prix": 980,
+          "classe": "Economique"
+        },
+        {
+          "date_depart": "2025-02-24",
+          "compagnie": "ANA",
+          "numero_vol": "NH1234",
+          "duree": "14h45",
+          "heure_depart": "14:15",
+          "heure_arrivee": "15:00",
+          "prix": 1050,
+          "classe": "Economique"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "aeroport_depart": "Paris CDG",
+    "devise": "EUR",
+    "total_destinations": 11,
+    "date_mise_a_jour": "2025-01-15"
+  }
+}

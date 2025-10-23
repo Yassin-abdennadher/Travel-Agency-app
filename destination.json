@@ -1,0 +1,98 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "ville": "Paris",
+      "pays": "France",
+      "code_pays": "FR",
+      "continent": "Europe",
+      "affichage": "Paris,France"
+    },
+    {
+      "id": 2,
+      "ville": "Marseille",
+      "pays": "France",
+      "code_pays": "FR",
+      "continent": "Europe",
+      "affichage": "Marseille,France"
+    },
+    {
+      "id": 3,
+      "ville": "Nice",
+      "pays": "France",
+      "code_pays": "FR",
+      "continent": "Europe",
+      "affichage": "Nice,France"
+    },
+    {
+      "id": 4,
+      "ville": "Lille",
+      "pays": "France",
+      "code_pays": "FR",
+      "continent": "Europe",
+      "affichage": "Lille,France"
+    },
+    {
+      "id": 5,
+      "ville": "Tunis",
+      "pays": "Tunisie",
+      "code_pays": "TN",
+      "continent": "Afrique",
+      "affichage": "Tunis,Tunisie"
+    },
+    {
+      "id": 6,
+      "ville": "Monastir",
+      "pays": "Tunisie",
+      "code_pays": "TN",
+      "continent": "Afrique",
+      "affichage": "Monastir,Tunisie"
+    },
+    {
+      "id": 7,
+      "ville": "Djerba",
+      "pays": "Tunisie",
+      "code_pays": "TN",
+      "continent": "Afrique",
+      "affichage": "Djerba,Tunisie"
+    },
+    {
+      "id": 8,
+      "ville": "Enfidha",
+      "pays": "Tunisie",
+      "code_pays": "TN",
+      "continent": "Afrique",
+      "affichage": "Enfidha,Tunisie"
+    },
+    {
+      "id": 9,
+      "ville": "Tokyo",
+      "pays": "Japon",
+      "code_pays": "JP",
+      "continent": "Asie",
+      "affichage": "Tokyo,Japon"
+    },
+    {
+      "id": 10,
+      "ville": "Osaka",
+      "pays": "Japon",
+      "code_pays": "JP",
+      "continent": "Asie",
+      "affichage": "Osaka,Japon"
+    },
+    {
+      "id": 11,
+      "ville": "Fukuoka",
+      "pays": "Japon",
+      "code_pays": "JP",
+      "continent": "Asie",
+      "affichage": "Fukuoka,Japon"
+    }
+  ],
+  "metadata": {
+    "total_destinations": 11,
+    "pays_representes": ["France", "Tunisie", "Japon"],
+    "continents_representes": ["Europe", "Afrique", "Asie"],
+    "date_mise_a_jour": "2025-01-01"
+  }
+}
